@@ -1,0 +1,15 @@
+{
+  "companyName": "Pow.co",
+  "industry": "Energy supply for SMEs",
+  "services": ["Electricity", "Gas"],
+  "contact": {
+    "email": "support@pow.co",
+    "phone": "+1-800-555-POW"
+  },
+  "faq": [
+    {
+      "question": "How can I reduce my energy bill?",
+      "answer": "You can switch to our SME Green Saver plan."
+    }
+  ]
+}
